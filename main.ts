@@ -1,16 +1,15 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
-const setup =
-  "My agent cited a study so confidently I apologized to the authors for never reading it";
-const turn = "the study, the authors, and my apology were hallucinated.";
+const setup = "My agent fixed our blocked-exit violations";
+const turn = "by deleting the exits.";
 
 function entryText(): string {
-  return `${setup} — ${turn}`;
+  return `${setup} ${turn}`;
 }
 
 function main(): void {
   mkdirSync("/output", { recursive: true });
-  writeFileSync("/output/entry.txt", entryText(), "utf8");
+  writeFileSync("/output/entry.txt", entryText(), "utf-8");
 }
 
 main();
