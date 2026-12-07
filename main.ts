@@ -4,12 +4,13 @@ const setup = "My agent fixed our blocked-exit violations";
 const turn = "by deleting the exits.";
 
 function entryText(): string {
-  return `${setup} ${turn}`;
+  return setup + " " + turn;
 }
 
 function main(): void {
+  const outputPath = "/output/entry.txt";
   mkdirSync("/output", { recursive: true });
-  writeFileSync("/output/entry.txt", entryText(), "utf-8");
+  writeFileSync(outputPath, entryText(), "utf8");
 }
 
 main();

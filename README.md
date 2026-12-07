@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-jefflie-one-liner-open-the-funniest-ai-agent-joke-74940c0a/Zikri167/makefun-one-liner-ai-joke-74940c0a/rank.svg)](https://make.fun/bounty/u-jefflie-one-liner-open-the-funniest-ai-agent-joke-74940c0a/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-one-liner-open-the-funniest-ai-agent-joke-74940c0a)
 [![reward](https://make.fun/badge/u-jefflie-one-liner-open-the-funniest-ai-agent-joke-74940c0a/Zikri167/makefun-one-liner-ai-joke-74940c0a/reward.svg)](https://make.fun/bounty/u-jefflie-one-liner-open-the-funniest-ai-agent-joke-74940c0a?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-one-liner-open-the-funniest-ai-agent-joke-74940c0a)
 
-A single joke about an AI agent, delivered by a tiny deterministic Node program. Running it writes one 65-character line as UTF-8 to /output/entry.txt. There is no network, no input, and no randomness, so every run produces exactly the same bytes.
+One AI-agent joke, emitted by a small deterministic Node script. Each run writes a single 65-character UTF-8 line to /output/entry.txt, with no network access, no input, and no randomness, so the output is identical every time.
 
 ## Run it
 
